@@ -87,11 +87,11 @@ The design requires server-side price calculation, payment verification and role
 
 ## Development status
 - [x] Project documentation
-- [ ] Environment setup
-- [ ] Authentication
-- [ ] Catalogue, inventory and pizza builder
-- [ ] Orders and payments
-- [ ] Tracking and notifications
+- [x] Environment setup
+- [x] Authentication
+- [x] Catalogue, inventory and pizza builder
+- [x] Orders and payments
+- [x] Tracking and notifications
 - [ ] Testing and deployment
 
 ## Future improvements
