@@ -1,0 +1,87 @@
+
+/* GLOBAL RESET */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-ivory);
+  color: var(--color-espresso);
+  font-family: var(--font-body);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+
+/* SHARED TYPOGRAPHY */
+.eyebrow {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: var(--color-olive);
+  margin-bottom: 30px;
+}
+
+.eyebrow span {
+  color: var(--color-burgundy);
+  margin-right: 8px;
+}
+
+
+/* APP LAYOUT */
+.app {
+  width: 100%;
+  min-height: 100vh;
+  padding: 100px 7% 0;
+}
+
+@media (max-width: 850px) {
+  .app {
+    padding: 100px 5% 0;
+  }
+}
+
+
+
+/* CUSTOM SCROLLBAR */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F4EBDD;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6E252B;
+  border-radius: 20px;
+  border: 2px solid #F4EBDD;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #292722;
+}
+
+/* Firefox */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #6E252B #F4EBDD;
+}

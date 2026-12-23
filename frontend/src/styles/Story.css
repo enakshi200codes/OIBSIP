@@ -1,0 +1,58 @@
+.story-section {
+  position: relative;
+  padding: 110px 8%;
+  background: #292722;
+  color: #F4EBDD;
+  margin-top: 100px;
+  border-radius: 25px;
+}
+
+.story-content {
+  max-width: 650px;
+}
+
+.story-content .eyebrow {
+  color: #D99A54;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.story-content h2 {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 1.05;
+  font-weight: 400;
+  margin-bottom: 25px;
+}
+
+.story-content h2 em {
+  color: #D99A54;
+}
+
+.story-content > p:last-child {
+  max-width: 460px;
+  font-size: 15px;
+  line-height: 1.9;
+  color: #d5cfc4;
+}
+
+.story-note {
+  margin-top: 65px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(244, 235, 221, 0.2);
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #D99A54;
+}
+
+@media (max-width: 550px) {
+  .story-section {
+    padding: 65px 8%;
+    margin-top: 65px;
+  }
+
+  .story-note {
+    margin-top: 40px;
+  }
+}

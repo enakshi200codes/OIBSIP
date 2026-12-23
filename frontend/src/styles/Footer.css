@@ -1,0 +1,17 @@
+.footer {
+  min-height: 65px;
+  border-top: 1px solid rgba(41, 39, 34, 0.15);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: #898173;
+}
+
+@media (max-width: 550px) {
+  .footer {
+    gap: 15px;
+    font-size: 8px;
+  }
+}

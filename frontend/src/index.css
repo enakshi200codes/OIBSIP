@@ -1,0 +1,17 @@
+
+@import "tailwindcss";
+
+@theme {
+  /* Brand colours */
+  --color-ivory: #F4EBDD;
+  --color-burgundy: #6E252B;
+  --color-olive: #596348;
+  --color-espresso: #292722;
+  --color-crust: #D99A54;
+
+  /* Typography */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Inter", sans-serif;
+}
+
+@import "./styles/global.css";
