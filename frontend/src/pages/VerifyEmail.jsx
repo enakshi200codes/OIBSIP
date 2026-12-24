@@ -2,13 +2,38 @@
 import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 
+// Reuse an existing request for the same token.
+const verificationRequests = new Map();
+
+function verifyEmailRequest(token) {
+  if (!verificationRequests.has(token)) {
+    const request = fetch(
+      `http://localhost:5000/api/auth/verify-email?token=${encodeURIComponent(token)}`
+    ).then(async (response) => {
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(data.message || "Email verification failed.");
+      }
+
+      return data;
+    });
+
+    verificationRequests.set(token, request);
+  }
+
+  return verificationRequests.get(token);
+}
+
 function VerifyEmail() {
   const [searchParams] = useSearchParams();
+  const token = searchParams.get("token");
+
   const [status, setStatus] = useState("loading");
   const [message, setMessage] = useState("Verifying your email...");
 
   useEffect(() => {
-    const token = searchParams.get("token");
+    let cancelled = false;
 
     if (!token) {
       setStatus("error");
@@ -16,28 +41,24 @@ function VerifyEmail() {
       return;
     }
 
-    const verify = async () => {
-      try {
-        const response = await fetch(
-          `http://localhost:5000/api/auth/verify-email?token=${encodeURIComponent(token)}`
-        );
-
-        const data = await response.json();
-
-        if (!response.ok) {
-          throw new Error(data.message || "Email verification failed.");
+    verifyEmailRequest(token)
+      .then((data) => {
+        if (!cancelled) {
+          setStatus("success");
+          setMessage(data.message || "Email verified successfully!");
         }
+      })
+      .catch((error) => {
+        if (!cancelled) {
+          setStatus("error");
+          setMessage(error.message);
+        }
+      });
 
-        setStatus("success");
-        setMessage(data.message || "Email verified successfully!");
-      } catch (error) {
-        setStatus("error");
-        setMessage(error.message);
-      }
+    return () => {
+      cancelled = true;
     };
-
-    verify();
-  }, [searchParams]);
+  }, [token]);
 
   return (
     <div

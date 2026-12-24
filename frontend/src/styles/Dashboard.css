@@ -115,7 +115,7 @@
 
 .dashboard-order-button {
   background: var(--burgundy);
-  color: white;
+  color: var(--burgundy);
 }
 
 .dashboard-order-button:hover {

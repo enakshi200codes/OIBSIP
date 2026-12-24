@@ -12,6 +12,8 @@ import Dashboard from "./pages/Dashboard";
 import BuildPizza from "./pages/BuildPizza";
 import AdminLogin from "./pages/AdminLogin";
 import AdminDashboard from "./pages/AdminDashboard";
+import CustomCursor from "./components/CustomCursor";
+import BrandIntro from "./components/BrandIntro";
 
 import Cart from "./components/Cart";
 import ProtectedRoute from "./components/ProtectedRoute";
@@ -24,8 +26,15 @@ function App() {
     <AuthProvider>
       <CartProvider>
         <BrowserRouter>
+        <CustomCursor />
           <Routes>
-            <Route path="/" element={<Home />} />
+            <Route path="/" element={
+                  <>
+                    <BrandIntro />
+                    <Home />
+                  </>
+                }
+              />
             <Route path="/checkout" element={<Checkout />} />
             <Route path="/build-pizza" element={<BuildPizza />} />
 

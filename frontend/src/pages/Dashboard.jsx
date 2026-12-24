@@ -103,7 +103,7 @@ function Dashboard() {
         </Link>
 
         <nav className="dashboard-nav">
-          <Link to="/">Menu</Link>
+          <Link to="/">Home</Link>
           <Link to="/build-pizza">Build Your Pizza</Link>
           <Link to="/dashboard">My Orders</Link>
 

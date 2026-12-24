@@ -1,0 +1,123 @@
+.brand-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  background: #F4EBDD;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  animation: introExit 0.7s ease-in-out 2.5s forwards;
+}
+
+.brand-intro-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+
+.brand-intro-name {
+  font-family: var(--font-display);
+  font-size: clamp(42px, 8vw, 90px);
+  font-weight: 500;
+  letter-spacing: 5px;
+  color: #292722;
+  margin: 0;
+
+  opacity: 0;
+  filter: blur(12px);
+  transform: translateY(20px);
+
+  animation: nameReveal 1s cubic-bezier(0.2, 0.7, 0.2, 1)
+    0.2s forwards;
+}
+
+.brand-intro-name span {
+  color: #6E252B;
+  font-style: italic;
+}
+
+.brand-intro-line {
+  width: 0;
+  height: 1px;
+  background: #6E252B;
+
+  animation: lineReveal 0.8s ease 1.1s forwards;
+}
+
+.brand-intro-tagline {
+  font-family: var(--font-body);
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #898173;
+  margin: 0;
+
+  opacity: 0;
+  transform: translateY(8px);
+
+  animation: taglineReveal 0.9s ease 1.5s forwards;
+}
+
+/* Wordmark entrance */
+@keyframes nameReveal {
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
+
+/* Burgundy line draws outward */
+@keyframes lineReveal {
+  to {
+    width: 180px;
+  }
+}
+
+/* Tagline entrance */
+@keyframes taglineReveal {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Entire intro disappears */
+@keyframes introExit {
+  to {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+
+@media (max-width: 500px) {
+  .brand-intro-name {
+    letter-spacing: 3px;
+  }
+
+  .brand-intro-tagline {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-intro {
+    animation: none;
+  }
+
+  .brand-intro-name,
+  .brand-intro-line,
+  .brand-intro-tagline {
+    animation: none;
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+
+  .brand-intro-line {
+    width: 180px;
+  }
+}

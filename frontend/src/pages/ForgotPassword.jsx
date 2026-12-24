@@ -17,7 +17,7 @@ function ForgotPassword() {
     setLoading(true);
 
     try {
-      const data = await forgotPassword({ email });
+      const data = await forgotPassword(email);
       setMessage(
         data.message ||
         "If an account exists, password reset instructions will be sent."
