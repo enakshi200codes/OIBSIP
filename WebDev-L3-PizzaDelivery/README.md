@@ -69,4 +69,120 @@ WebDev-L3-PizzaDelivery/
 │   │   ├── routes/
 │   │   ├── scripts/
 │   │   ├── services/
-│   │   ├──
+│   │   ├── utils/
+│   │   └── validators/
+│   └── package.json
+├── docs/
+│   ├── CURRENT_STATE.md
+│   ├── DESIGN_TOKENS.md
+│   ├── HANDOFF.md
+│   └── TECH_STACK.md
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── context/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   └── styles/
+│   └── package.json
+├── README.md
+└── .gitignore
+```
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js and npm
+- MongoDB database
+- Git
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/enakshi200codes/OIBSIP.git
+cd OIBSIP/WebDev-L3-PizzaDelivery
+```
+
+Install backend dependencies:
+
+```bash
+cd backend
+npm install
+```
+
+Install frontend dependencies:
+
+```bash
+cd ../frontend
+npm install
+```
+
+Configure the environment variables using the backend and frontend configuration requirements before starting the application.
+
+### Running the application
+
+Start the backend and frontend in separate terminals using their respective development scripts.
+
+Refer to each folder's `package.json` for the available commands.
+
+## 💳 Payment and Email Testing
+
+**Payment:** The current payment flow uses a simulated Razorpay-style integration for demonstration. It supports success and failure scenarios, but does not process real payments or charge actual money.
+
+**Email:** Ethereal Email is used for development and testing. Verification and password-reset emails can be previewed through Ethereal rather than delivered to a regular inbox.
+
+## 🔐 Security Considerations
+
+The application includes authentication, protected routes, password hashing, and HTTP-only authentication cookies.
+
+Payment processing is simulated. A production payment gateway integration, live email delivery, and production deployment configuration would require additional setup.
+
+Never commit environment files, API keys, database credentials, or other secrets.
+
+## 🧪 Testing
+
+The following application flows have been manually tested:
+
+- Registration, email verification, login, and password reset.
+- Session persistence and protected routes.
+- Menu browsing and cart operations.
+- Custom pizza creation.
+- Cash on Delivery checkout.
+- Simulated payment success and failure.
+- Customer order history and cancellation.
+- Admin authentication and order management.
+- Inventory updates and low-stock alerts.
+- Responsive layouts and production frontend build.
+
+## 📸 Screenshots
+
+Screenshots of the application will be added here.
+
+## 📚 Documentation
+
+Additional project documentation:
+
+- [Current State](docs/CURRENT_STATE.md)
+- [Handoff Notes](docs/HANDOFF.md)
+- [Design Tokens](docs/DESIGN_TOKENS.md)
+- [Technology Stack](docs/TECH_STACK.md)
+- [Development Rules](agents/RULES.md)
+
+## 🔮 Future Improvements
+
+- Real payment gateway integration.
+- Production email delivery.
+- Deployment and hosting.
+- Live order updates.
+- Coupons and promotional offers.
+- Saved custom pizza combinations.
+- Sales analytics and reporting.
+
+## 📄 License
+
+No license has been selected yet.
