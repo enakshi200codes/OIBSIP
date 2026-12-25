@@ -73,10 +73,6 @@ WebDev-L3-PizzaDelivery/
 │   │   └── validators/
 │   └── package.json
 ├── docs/
-│   ├── CURRENT_STATE.md
-│   ├── DESIGN_TOKENS.md
-│   ├── HANDOFF.md
-│   └── TECH_STACK.md
 ├── frontend/
 │   ├── public/
 │   ├── src/
@@ -87,8 +83,7 @@ WebDev-L3-PizzaDelivery/
 │   │   ├── services/
 │   │   └── styles/
 │   └── package.json
-├── README.md
-└── .gitignore
+└── README.md
 ```
 
 ## 🚀 Getting Started
@@ -99,36 +94,73 @@ WebDev-L3-PizzaDelivery/
 - MongoDB database
 - Git
 
-### Installation
-
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/enakshi200codes/OIBSIP.git
 cd OIBSIP/WebDev-L3-PizzaDelivery
 ```
 
-Install backend dependencies:
+### 2. Install backend dependencies
 
 ```bash
 cd backend
 npm install
 ```
 
-Install frontend dependencies:
+### 3. Install frontend dependencies
+
+Open another terminal from the project directory:
 
 ```bash
-cd ../frontend
+cd frontend
 npm install
 ```
 
-Configure the environment variables using the backend and frontend configuration requirements before starting the application.
+### 4. Configure environment variables
 
-### Running the application
+Create the required `.env` files using the environment configuration documented in `docs/TECH_STACK.md`.
 
-Start the backend and frontend in separate terminals using their respective development scripts.
+Configure the database connection, authentication, email settings, and other required backend settings before starting the application.
 
-Refer to each folder's `package.json` for the available commands.
+Never commit actual environment files or credentials.
+
+### 5. Start the backend
+
+From the `backend` directory:
+
+```bash
+npm run dev
+```
+
+The backend development server starts using Nodemon.
+
+### 6. Start the frontend
+
+From the `frontend` directory:
+
+```bash
+npm run dev
+```
+
+Vite starts the frontend development server and displays its local URL in the terminal.
+
+### Additional commands
+
+**Backend**
+
+```bash
+npm start
+npm run create-admin
+```
+
+**Frontend**
+
+```bash
+npm run build
+npm run lint
+npm run preview
+```
 
 ## 💳 Payment and Email Testing
 
@@ -159,9 +191,11 @@ The following application flows have been manually tested:
 - Inventory updates and low-stock alerts.
 - Responsive layouts and production frontend build.
 
-## 📚 Documentation
+## 📸 Screenshots
 
-Additional project documentation:
+Screenshots of the application will be added here.
+
+## 📚 Documentation
 
 - [Current State](docs/CURRENT_STATE.md)
 - [Handoff Notes](docs/HANDOFF.md)
