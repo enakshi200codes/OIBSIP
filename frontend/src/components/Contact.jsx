@@ -14,20 +14,20 @@ function Contact() {
       </div>
 
       <div className="contact-details">
-        <a href="mailto:your-email@example.com" className="contact-item">
+        <a href="mailto:enakshi.mukherjee12@gmail.com" className="contact-item">
           <span>EMAIL</span>
-          <strong>your-email@example.com</strong>
+          <strong>enakshi.mukherjee12@gmail.com</strong>
           <span className="contact-arrow">↗</span>
         </a>
 
         <a
-          href="https://www.instagram.com/your-handle/"
+          href="https://www.instagram.com/simply.enakshi/"
           target="_blank"
           rel="noreferrer"
           className="contact-item"
         >
           <span>INSTAGRAM</span>
-          <strong>@your-handle</strong>
+          <strong>@simply.enakshi</strong>
           <span className="contact-arrow">↗</span>
         </a>
       </div>

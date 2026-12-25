@@ -1,0 +1,140 @@
+.brand-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 100001;
+  background: #F4EBDD;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.brand-loader-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+
+/* Pizza illustration */
+
+.loader-pizza {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: pizzaFloat 2s ease-in-out infinite;
+}
+
+.loader-pizza-base {
+  position: relative;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: #D9A45B;
+  border: 5px solid #B77A42;
+  box-shadow: inset 0 0 0 5px #F0D39D;
+  animation: pizzaRotate 8s linear infinite;
+}
+
+.pizza-topping {
+  position: absolute;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #6E252B;
+}
+
+.topping-one {
+  top: 12px;
+  left: 19px;
+}
+
+.topping-two {
+  top: 17px;
+  right: 13px;
+}
+
+.topping-three {
+  top: 38px;
+  left: 30px;
+}
+
+.topping-four {
+  bottom: 10px;
+  left: 15px;
+}
+
+.topping-five {
+  bottom: 13px;
+  right: 12px;
+}
+
+/* Progress bar */
+
+.loader-progress {
+  width: 170px;
+  height: 2px;
+  background: rgba(110, 37, 43, 0.15);
+  overflow: hidden;
+}
+
+.loader-progress-fill {
+  width: 40%;
+  height: 100%;
+  background: #6E252B;
+  animation: progressMove 1.5s ease-in-out infinite;
+}
+
+/* Text */
+
+.loader-message {
+  font-family: var(--font-body);
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #74685B;
+  margin: 0;
+}
+
+.loader-brand {
+  font-family: var(--font-display);
+  font-size: 13px;
+  letter-spacing: 3px;
+  color: #292722;
+}
+
+/* Animations */
+
+@keyframes pizzaFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes pizzaRotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes progressMove {
+  0% {
+    transform: translateX(-110%);
+  }
+  100% {
+    transform: translateX(260%);
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .loader-pizza,
+  .loader-pizza-base,
+  .loader-progress-fill {
+    animation: none;
+  }
+}
