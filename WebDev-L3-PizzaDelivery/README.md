@@ -159,10 +159,6 @@ The following application flows have been manually tested:
 - Inventory updates and low-stock alerts.
 - Responsive layouts and production frontend build.
 
-## 📸 Screenshots
-
-Screenshots of the application will be added here.
-
 ## 📚 Documentation
 
 Additional project documentation:
